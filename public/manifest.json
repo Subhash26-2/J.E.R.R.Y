@@ -1,0 +1,26 @@
+{
+  "short_name": "J.E.R.R.Y",
+  "name": "J.E.R.R.Y. AI Assistant by SR",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='40' fill='%230f172a'/><circle cx='96' cy='96' r='70' fill='none' stroke='%2306b6d4' stroke-width='8'/><polygon points='96,40 145,130 47,130' fill='%2338bdf8' opacity='0.9'/><circle cx='96' cy='96' r='18' fill='%2338bdf8'/></svg>",
+      "type": "image/svg+xml",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='100' fill='%230f172a'/><circle cx='256' cy='256' r='180' fill='none' stroke='%2306b6d4' stroke-width='20'/><polygon points='256,100 390,360 122,360' fill='%2338bdf8' opacity='0.9'/><circle cx='256' cy='256' r='45' fill='%2338bdf8'/></svg>",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "id": "/",
+  "start_url": "/",
+  "background_color": "#030712",
+  "theme_color": "#06b6d4",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "description": "Next-Gen AI Executive Assistant by SR with voice, vision, live market telemetry, and neural memory.",
+  "categories": ["productivity", "utilities", "artificial intelligence"]
+}

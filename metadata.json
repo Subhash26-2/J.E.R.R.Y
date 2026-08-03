@@ -1,0 +1,13 @@
+{
+  "name": "J.E.R.R.Y",
+  "description": "Imported from GitHub: Subhash26-2",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation",
+    "display-capture"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
